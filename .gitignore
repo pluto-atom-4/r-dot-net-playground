@@ -1,0 +1,58 @@
+﻿# Build results
+bin/
+obj/
+*.dll
+*.exe
+*.exe.config
+*.so
+*.dylib
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.sln.iml
+*.user
+*.userprefs
+*.rsuser
+*.suo
+*.VC.db
+*.VC.VC.opendb
+
+# Rider
+.idea/
+*.sln.iml
+riderModule.iml
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+nuget.config.user
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Visual Studio cache
+.vs/
+
+# User-specific files
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Build artifacts
+publish/
+PublishProfiles/
+
+# Test results
+TestResults/
+*.trx
+
+# Misc
+*.log
+.vscode/
+.env
+.env.local
+

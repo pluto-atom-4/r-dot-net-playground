@@ -1,0 +1,17 @@
+<Window x:Class="RNetApp.UI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="RNetApp - ATLAS Data Processor" Height="600" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Background="White">
+        <StackPanel Margin="20" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="RNetApp - ATLAS Data Processor" FontSize="24" FontWeight="Bold" Margin="0,0,0,20" TextAlignment="Center"/>
+            <TextBlock Text="Bridging R Algorithms with .NET Desktop Applications" FontSize="14" TextAlignment="Center" Foreground="Gray"/>
+            <TextBlock Text="" Margin="0,30,0,0"/>
+            <TextBlock Text="Project structure initialized. Ready to add UI components." TextAlignment="Center"/>
+        </StackPanel>
+    </Grid>
+</Window>

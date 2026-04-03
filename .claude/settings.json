@@ -1,0 +1,81 @@
+{
+  "modelPreferences": {
+    "default": "claude-haiku-4-5-20251001",
+    "reasoning": "claude-opus-4-6",
+    "fast": true
+  },
+  "agents": {
+    "enabled": true,
+    "teamMode": true,
+    "teams": [
+      {
+        "name": "architecture",
+        "purpose": "Design and review system architecture, layering, and component interactions",
+        "model": "claude-opus-4-6",
+        "agents": [
+          {
+            "role": "architect",
+            "capabilities": ["design", "review", "refactoring"]
+          }
+        ]
+      },
+      {
+        "name": "implementation",
+        "purpose": "Implement features, fix bugs, and handle coding tasks",
+        "model": "claude-haiku-4-5-20251001",
+        "agents": [
+          {
+            "role": "developer",
+            "capabilities": ["coding", "testing", "debugging"]
+          },
+          {
+            "role": "tester",
+            "capabilities": ["testing", "validation"]
+          }
+        ]
+      },
+      {
+        "name": "integration",
+        "purpose": "Handle R integration, data flow, and infrastructure",
+        "model": "claude-haiku-4-5-20251001",
+        "agents": [
+          {
+            "role": "integration-engineer",
+            "capabilities": ["r-interop", "file-parsing", "data-pipelines"]
+          }
+        ]
+      }
+    ]
+  },
+  "codebase": {
+    "language": "csharp",
+    "framework": "dotnet8",
+    "architecture": "hexagonal",
+    "uiFramework": "wpf"
+  },
+  "development": {
+    "buildCommand": "dotnet build",
+    "testCommand": "dotnet test",
+    "formatCommand": "dotnet format",
+    "runCommand": "dotnet run --project ATLAS.UI"
+  },
+  "conventions": {
+    "namingConvention": "PascalCase",
+    "asyncMethods": "ValueTask or Task for I/O",
+    "errorHandling": "Explicit exception handling with meaningful messages",
+    "testing": "xUnit with CommunityToolkit.Mvvm patterns"
+  },
+  "rIntegration": {
+    "strategy": "R.NET in-process",
+    "fallback": "ProcessStartInfo wrapper",
+    "dataExchange": "CSV files or R data frames via R.NET"
+  },
+  "paths": {
+    "source": "src/",
+    "tests": "tests/",
+    "resources": "ATLAS.Resources/R_Scripts/",
+    "ui": "ATLAS.UI/",
+    "core": "ATLAS.Core/",
+    "infrastructure": "ATLAS.Infrastructure/"
+  }
+}
